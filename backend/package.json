@@ -12,7 +12,10 @@
     "db:migrate": "prisma migrate dev",
     "db:seed": "tsx prisma/seed.ts",
     "db:studio": "prisma studio",
-    "worker": "tsx src/workers/reminderWorker.ts"
+    "worker": "tsx src/workers/reminderWorker.ts",
+    "predev": "node ../scripts/security-guard.mjs",
+    "prestart": "node ../scripts/security-guard.mjs",
+    "prebuild": "node ../scripts/security-guard.mjs"
   },
   "keywords": [
     "crm"

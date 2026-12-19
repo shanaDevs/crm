@@ -6,7 +6,10 @@
     "dev": "node init && next dev -p 3002",
     "build": "node init && next build",
     "start": "node init && next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "predev": "node ../scripts/security-guard.mjs",
+    "prestart": "node ../scripts/security-guard.mjs",
+    "prebuild": "node ../scripts/security-guard.mjs"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",

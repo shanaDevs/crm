@@ -17,7 +17,9 @@
     "db:seed": "npm run db:seed -w crmtool-backend",
     "db:studio": "npm run db:studio -w crmtool-backend",
     "start:backend": "node init && npm run start -w crmtool-backend",
-    "start:frontend": "node init && npm run start -w crmtool-frontend"
+    "start:frontend": "node init && npm run start -w crmtool-frontend",
+    "predev": "node scripts/security-guard.mjs",
+    "prebuild": "node scripts/security-guard.mjs"
   },
   "devDependencies": {
     "concurrently": "^9.2.1"
